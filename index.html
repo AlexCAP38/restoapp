@@ -10,12 +10,12 @@
 
 <body>
     <header class="header">
-        <div class="discount">
+        <aside class="discount">
             Бесплатная доставка от 1 000 ₽
             <button class="discount__close-btn">
                 <img src="./images/x-mark.svg" alt="Кнопка закрыть">
             </button>
-        </div>
+        </aside>
         <div class="header__container">
             <img class="header__logo" src="./images/nameapp.svg" alt="Логотип">
             <nav>
@@ -49,25 +49,33 @@
             <ul class="menu__list">
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/image01.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/image01.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__title">Пицца</p>
                     </a>
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/image02.png" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/image02.png" alt="Изображение блюда">
+                        </div>
                         <p class="card__title">Супы</p>
                     </a>
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/image03.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/image03.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__title">Горячие блюда</p>
                     </a>
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/image04.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/image04.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__title">Салаты</p>
                     </a>
                 </li>
@@ -78,21 +86,30 @@
             <ul class="menu__list">
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/new01.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/new01.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Китайский яичный суп</p>
                         <p class="card__describe">Традиционный китайский суп с яйцом и томатами черри</p>
+                        <div class="card__icons-container">
+                            <div class="card__icon card__icon--green">
+                                <img src="./images/leaves.svg" alt="Веганское блюдо">
+                            </div>
+                        </div>
                     </a>
                     <button class="menu__btn">350 ₽</button>
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/new02.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/new02.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Паэлья</p>
                         <p class="card__describe">Традиционное испанское блюдо — рис, колбаски чоризо, куриное бедро,
                             кальмар, кукуруза, горошек, специи</p>
                         <div class="card__icons-container">
                             <div class="card__icon card__icon--green">
-                                <img src="./images/leaves.svg" alt="иконка">
+                                <img src="./images/leaves.svg" alt="Веганское блюдо">
                             </div>
                         </div>
                     </a>
@@ -100,7 +117,9 @@
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/new03.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/new03.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Биф Бургеньон</p>
                         <p class="card__describe">Блюдо французской кухни — тушёные кусочки говядины с картофелем
                             и болгарским перцем</p>
@@ -109,12 +128,14 @@
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/new04.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/new04.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Битые огурцы</p>
                         <p class="card__describe">Салат из свежих битых огурцов с уйгурским соусом, кешью и кунжутом</p>
                         <div class="card__icons-container">
                             <div class="card__icon card__icon--green">
-                                <img src="./images/leaves.svg" alt="иконка">
+                                <img src="./images/leaves.svg" alt="Веганское блюдо">
                             </div>
                         </div>
                     </a>
@@ -127,7 +148,10 @@
             <ul class="menu__list">
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/popular01.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+
+                            <img class="card__image" src="./images/popular01.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Пепперони</p>
                         <p class="card__describe">Просто и вкусно - томатная основа маринара, колбаски пепперони и сыр
                             моцарелла</p>
@@ -136,13 +160,15 @@
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/popular02.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/popular02.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Груша Горгонзола</p>
                         <p class="card__describe">Нежная пицца на основе сливочного соуса с сыром горгондзола, грушей,
                             медом и кедровыми орехами</p>
                         <div class="card__icons-container">
                             <div class="card__icon card__icon--green">
-                                <img src="./images/leaves.svg" alt="иконка">
+                                <img src="./images/leaves.svg" alt="Веганское блюдо">
                             </div>
                         </div>
                     </a>
@@ -150,7 +176,10 @@
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/popular03.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+
+                            <img class="card__image" src="./images/popular03.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Фо Бо</p>
                         <p class="card__describe">Вьетнамский суп с рисовой лапшой, в котором используется говядина,
                             свежая зелень и ростки сои. Подают с добавками, такими как мята, долька лайма, острый соус
@@ -160,17 +189,19 @@
                 </li>
                 <li class="menu__item">
                     <a class="card" href="#">
-                        <img class="card__image" src="./images/popular04.jpg" alt="Изображение блюда">
+                        <div class="card__gradient">
+                            <img class="card__image" src="./images/popular04.jpg" alt="Изображение блюда">
+                        </div>
                         <p class="card__caption">Том Ям с морепродуктами</p>
                         <p class="card__describe">Традиционный тайский суп, на основе кокосового молока и сливок, с
                             добавлением креветок, кальмаров, грибов шиитаке и шампиньонов, помидоров черри и свежей
                             зелени. Подается с паровым тайским рисом</p>
                         <div class="card__icons-container">
                             <div class="card__icon card__icon--orange">
-                                <img src="./images/sharp.svg" alt="иконка">
+                                <img src="./images/sharp.svg" alt="Острое блюдо">
                             </div>
                             <div class="card__icon card__icon--blue">
-                                <img src="./images/seafood.svg" alt="иконка">
+                                <img src="./images/seafood.svg" alt="Рыбное блюдо">
                             </div>
                         </div>
                     </a>
