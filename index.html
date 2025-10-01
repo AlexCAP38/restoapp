@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./style.css">
     <title>Resto App</title>
 </head>
 
@@ -44,7 +44,7 @@
         </div>
     </header>
     <main class="main">
-        <section class="menu">
+        <section class="menu" aria-label="Раздел Меню">
             <h1 class="menu__title">Меню</h1>
             <ul class="menu__list">
                 <li class="menu__item">
@@ -81,7 +81,7 @@
                 </li>
             </ul>
         </section>
-        <section class="menu">
+        <section class="menu" aria-label="Раздел новинки">
             <h1 class="menu__title">Новинки</h1>
             <ul class="menu__list">
                 <li class="menu__item">
@@ -143,13 +143,12 @@
                 </li>
             </ul>
         </section>
-        <section class="menu">
+        <section class="menu" aria-label="Раздел популярных блюд">
             <h1 class="menu__title">Популярное</h1>
             <ul class="menu__list">
                 <li class="menu__item">
                     <a class="card" href="#">
                         <div class="card__gradient">
-
                             <img class="card__image" src="./images/popular01.jpg" alt="Изображение блюда">
                         </div>
                         <p class="card__caption">Пепперони</p>
@@ -177,7 +176,6 @@
                 <li class="menu__item">
                     <a class="card" href="#">
                         <div class="card__gradient">
-
                             <img class="card__image" src="./images/popular03.jpg" alt="Изображение блюда">
                         </div>
                         <p class="card__caption">Фо Бо</p>
@@ -206,6 +204,104 @@
                         </div>
                     </a>
                     <button class="menu__btn">590 ₽</button>
+                </li>
+            </ul>
+        </section>
+        <section class="menu" aria-label="Раздел акции">
+            <h1 class="menu__title">Акции</h1>
+            <ul class="menu__list">
+                <li class="menu__item menu__item--long-card">
+                    <a class="long-card" href="#">
+                        <div class="long-card__gradient">
+                            <img class="long-card__image" src="./images/discount01.png" alt="Изображение акции">
+                        </div>
+                        <p class="long-card__title">Статус «Platina»<br>привилегированным клиентам</p>
+                        <div class="long-card__tags-container">
+                            <div class="long-card__tag">Скидка 10%</div>
+                        </div>
+                    </a>
+                </li>
+                <li class="menu__item menu__item--long-card">
+                    <a class="long-card" href="#">
+                        <div class="long-card__gradient">
+                            <img class="long-card__image" src="./images/discount02.png" alt="Изображение акции">
+                        </div>
+                        <p class="long-card__title">Скидка на все покупки<br>при регистрации</p>
+                        <div class="long-card__tags-container">
+                            <div class="long-card__tag">Скидка 5%</div>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </section>
+        <section class="menu" aria-label="Раздел события">
+            <h1 class="menu__title">События</h1>
+            <ul class="menu__list">
+                <li class="menu__item menu__item--long-card">
+                    <a class="long-card" href="#">
+                        <div class="long-card__gradient">
+                            <img class="long-card__image" src="./images/event01.png" alt="Изображение события">
+                        </div>
+                        <p class="long-card__title">Первый в этом году Stand-Up</p>
+                        <div class="long-card__tags-container">
+                            <div class="long-card__tag">27 января</div>
+                            <div class="long-card__tag">В 21:00</div>
+                        </div>
+                        <div class="long-card__badges-container">
+                            <div class="long-card__badge long-card__badge--soon">Скоро</div>
+                        </div>
+                    </a>
+                </li>
+                <li class="menu__item menu__item--long-card">
+                    <a class="long-card" href="#">
+                        <div class="long-card__gradient">
+                            <img class="long-card__image" src="./images/event02.png" alt="Изображение события">
+                        </div>
+                        <p class="long-card__title">День рождения в «Гастроцех»</p>
+                        <div class="long-card__tags-container">
+                            <div class="long-card__tag">21 января</div>
+                            <div class="long-card__tag">Скидка 20%</div>
+                        </div>
+                        <div class="long-card__badges-container">
+                            <div class="long-card__badge long-card__badge--end">Завершено</div>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+            <button class="menu__btn-event">Все события</button>
+        </section>
+        <section class="menu" aria-label="Раздел заведения">
+            <h1 class="menu__title">Наши заведения</h1>
+            <ul class="menu__list">
+                <li class="menu__item menu__item--long-card">
+                    <a class="long-card" href="#">
+                        <div class="long-card__gradient">
+                            <img class="long-card__image" src="./images/building01.png" alt="Изображение события">
+                        </div>
+                        <p class="long-card__title">Фудкорт — Кафе «Гастроцех»</p>
+                        <div class="long-card__tags-container">
+                            <div class="long-card__tag">Открыт еще 1 ч 20 мин</div>
+                            <div class="long-card__tag">с 10:00 до 23:00</div>
+                        </div>
+                        <div class="long-card__badges-container">
+                            <div class="long-card__badge long-card__badge--open">Открыт</div>
+                        </div>
+                    </a>
+                </li>
+                <li class="menu__item menu__item--long-card">
+                    <a class="long-card" href="#">
+                        <div class="long-card__gradient">
+                            <img class="long-card__image" src="./images/building02.png" alt="Изображение события">
+                        </div>
+                        <p class="long-card__title">«Гастроцех» Пицца</p>
+                        <div class="long-card__tags-container">
+                            <div class="long-card__tag">21 января</div>
+                            <div class="long-card__tag">Скидка 20%</div>
+                        </div>
+                        <div class="long-card__badges-container">
+                            <div class="long-card__badge long-card__badge--open">Открыт</div>
+                        </div>
+                    </a>
                 </li>
             </ul>
         </section>
