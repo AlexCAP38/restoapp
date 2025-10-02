@@ -1,0 +1,9 @@
+.social-links {
+    display: flex;
+    gap: .8rem;
+
+    a:hover {
+        filter: brightness(160%);
+        transition: filter 0.2s;
+    }
+}

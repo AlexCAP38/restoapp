@@ -33,9 +33,15 @@
             font-size: 1.8rem;
             font-weight: 600;
             color: var(--main-color-text);
+            background-color: #F4F4F4;
             border: 0;
             border-radius: 1.6rem;
             cursor: pointer;
+        }
+
+        .menu__btn:hover {
+            background-color: #E8E8E8;
+            transition: background-color .2s;
         }
     }
 
@@ -57,11 +63,26 @@
         border-radius: 1.6rem;
         cursor: pointer;
     }
+
+
+    .menu__btn-event:hover {
+        background-color: var(--main-background-color);
+        color: #fff;
+
+        transition: background-color .2s,
+            color .2s;
+    }
+
 }
 
 .menu:nth-child(2) {
     margin-top: -0.5rem;
 }
+
 .menu:nth-child(3) {
     margin-top: -0.5rem;
+}
+
+.menu:last-of-type {
+    padding-bottom: 6.4rem;
 }

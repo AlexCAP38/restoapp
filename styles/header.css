@@ -11,53 +11,9 @@
         padding: 0 6.4rem;
     }
 
-    .header__link {
-        cursor: pointer;
-        text-decoration: none;
-    }
-
-    .header__nav-list {
-        display: flex;
-        list-style: none;
-
-        a {
-            cursor: pointer;
-            text-decoration: none;
-            color: var(--link-color-text);
-            font-weight: 600;
-        }
-
-        li:not(:last-child) {
-            margin-right: 2.4rem;
-        }
-    }
-
     .header__contacts {
         display: flex;
         align-items: center;
-
-        .header__info {
-            display: flex;
-            flex-direction: column;
-            color: var(--link-color-text);
-
-            .header__tel {
-                margin: 0;
-                text-align: right;
-                font-size: 1.8rem;
-                line-height: 2.4rem;
-                font-weight: 600;
-                text-decoration: none;
-                color: var(--link-color-text);
-            }
-
-            .header__time {
-                text-align: right;
-                font-size: 1.2rem;
-                font-weight: 400;
-                margin: 0;
-            }
-        }
 
         .header__buttons {
             margin-left: 6.4rem;
@@ -72,6 +28,7 @@
                 margin: 0;
                 cursor: pointer;
 
+
                 img {
                     width: 2.4rem;
                     height: 2.4rem;
@@ -82,33 +39,29 @@
                 margin-left: 1.6rem;
                 background-color: var(--main-background-color);
             }
-        }
 
-    }
-}
 
-.discount {
-    width: 100%;
-    height: 4.8rem;
-    background-color: var(--main-background-color);
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 1.8rem;
-    font-weight: 600;
+            .header__button:hover {
+                background-color: var(--main-background-color);
 
-    .discount__close-btn {
-        background-color: transparent;
-        border: 0;
-        cursor: pointer;
-        width: 20px;
-        height: 20px;
-        padding: 0;
-        margin-left: 1.4rem;
+                img {
+                    filter: invert(1);
+                }
 
-        img {
-            width: inherit;
+                transition: background-color .2s,
+                filter .2s;
+            }
+
+            .header__button--basket:hover {
+                background-color: transparent;
+
+                img {
+                    filter: invert(1);
+                }
+
+                transition: background-color .2s,
+                filter .2s;
+            }
         }
     }
 }
