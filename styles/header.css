@@ -11,6 +11,11 @@
         padding: 0 6.4rem;
     }
 
+    .header__link {
+        cursor: pointer;
+        text-decoration: none;
+    }
+
     .header__nav-list {
         display: flex;
         list-style: none;
@@ -42,6 +47,8 @@
                 font-size: 1.8rem;
                 line-height: 2.4rem;
                 font-weight: 600;
+                text-decoration: none;
+                color: var(--link-color-text);
             }
 
             .header__time {

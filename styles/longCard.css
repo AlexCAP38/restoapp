@@ -32,8 +32,8 @@
 
     .long-card__tags-container {
         position: absolute;
-        top: 4rem;
-        left: 4rem;
+        top: 3.2rem;
+        left: 3.2rem;
         gap: .8rem;
         display: flex;
 
@@ -53,8 +53,8 @@
 
     .long-card__badges-container {
         position: absolute;
-        top: 4rem;
-        right: 4rem;
+        top: 3.2rem;
+        right: 3.2rem;
         gap: .8rem;
         display: flex;
 

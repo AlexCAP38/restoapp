@@ -58,3 +58,10 @@
         cursor: pointer;
     }
 }
+
+.menu:nth-child(2) {
+    margin-top: -0.5rem;
+}
+.menu:nth-child(3) {
+    margin-top: -0.5rem;
+}
