@@ -1,8 +1,10 @@
-const btnDiscount = document.querySelector('.discount__close-btn');
 const blockDiscount = document.querySelector('.discount');
+const btnDiscount = document.querySelector('.discount__close-btn');
 
-btnDiscount.addEventListener('click', () => {
-    if (!blockDiscount) return;
+function handleClickBtn () {
+    if (!blockDiscount && !btnDiscount) return;
     blockDiscount.style.display = 'none';
-    btnDiscount.removeEventListener('click', () => { });
-})
+    btnDiscount.removeEventListener('click', handleClickBtn);
+}
+
+btnDiscount.addEventListener('click', handleClickBtn);
